@@ -1,0 +1,25 @@
+1.git init
+2.git clone <repository-URL>
+3.git remote -v
+4.git status
+5.git add filename
+6.git add .
+7.git commit -m "commit message"
+8.git diff
+9.git diff --cached
+10.git log
+11.git log --oneline
+12.git branch
+13.git branch branch-name
+14.git switch branch-name
+15.git switch -c branch-name
+16.git merge branch-name
+17.Git stops the marge and asks us to fix the conflicting files manually, then commit the result.
+18.git pull
+19.git push
+20.It means there are local edits that aren't committed yet.
+   *There are two options:
+   1.commit the changes first.
+   2.Temporarily stash the changes(hides unfinished work for a while and keep it safe).
+21.A Git conflict occurs when Git cannot automatically merge changes because the same part of a file has been modified in different ways.
+22.A conflict happens when two people or two branches make changes to the same lines of a file at the same time, so Git doesn’t know which version to keep.
